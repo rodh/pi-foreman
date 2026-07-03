@@ -1,0 +1,6 @@
+[
+  { "name": "js-syntax", "cmd": "find . -name '*.js' -not -path './node_modules/*' -exec node --check {} +" },
+  { "name": "html", "cmd": "tidy -qe index.html; test $? -lt 2" },
+  { "name": "css", "cmd": "npx --yes csstree-validator styles.css" },
+  { "name": "no-dup-scripts", "cmd": "test $(grep -c 'game.js' index.html) -le 1" }
+]
